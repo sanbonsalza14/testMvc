@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>메인 페이지</title>
+</head>
+<body>
+<h1> 게시판 메인 페이지</h1>
+<ul>
+ <li> <a th:href="@{/articles/list}">전체 게시글 읽기</a> </li>
+  <li> <a th:href="@{/articles/7}">7번 게시글 읽어오기 </a></li>
+  <li> <a th:href="@{/articles/create(name='tom',weight=80,height=180)}">톰 정보 입력</a> </li>
+  <li> <a th:href="@{/articles/update}">업데이트 성공 </a></li>
+  <li> <a th:href="@{/articles/7/update}">7번 글 수정 폼 </a></li>
+  <li> <a th:href="@{/articles/3/delete}">3번 글 삭제 </a></li>
+  <li> <a th:href="@{articles/11/articleComment}">11번 게시글 댓글 보기</a> </li>
+  <li> <a th:href="@{/articles/15/articleComments/3/delete}">15번 글의 3번째 댓글 삭제</a></li>
+
+</ul>
+
+<hr>
+<a th:href="@{/}">홈으로</a>
+
+
+</body>
+</html>

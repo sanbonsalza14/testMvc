@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>구구단</title>
+</head>
+<body>
+<!--<h1>구구단 3단 출력</h1>-->
+<!--<ul>-->
+<!--  <li th:each="i : ${#numbers.sequence(1, 9)}">-->
+<!--    <span th:text="|3 × ${i} = ${i * 3}|"></span>-->
+<!--  </li>-->
+<!--</ul>-->
+<!--<hr>-->
+<h1>구구단 출력</h1>
+
+<table border="1">
+  <tr>
+    <th th:each="dan : ${danList}" th:text="|${dan}단|"></th>
+  </tr>
+  <tr th:each="i : ${guguRange}">
+    <td th:each="dan : ${danList}" th:text="|${dan} × ${i} = ${dan * i}|"></td>
+  </tr>
+</table>
+
+<hr>
+<a th:href="@{/}">홈으로</a>
+</body>
+</html>

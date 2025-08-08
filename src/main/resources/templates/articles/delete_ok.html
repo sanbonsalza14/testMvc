@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>삭제 완료</title>
+</head>
+<body>
+
+<h1>삭제 완료</h1>
+
+<!-- 댓글 삭제 (commentId가 존재하고 null 아님) -->
+<p th:if="${#ctx.containsVariable('commentId') and commentId != null}"
+   th:text="'게시글 번호 ' + ${id} + '번의 ' + ${commentId} + '번 댓글이 삭제되었습니다.'">
+    댓글 삭제 완료 메시지
+</p>
+
+<!-- 게시글 삭제 (commentId가 없거나 null) -->
+<p th:if="${!#ctx.containsVariable('commentId') or commentId == null}"
+   th:text="'게시글 번호 ' + ${id} + '번이 삭제되었습니다.'">
+    게시글 삭제 완료 메시지
+</p>
+
+<hr>
+<a th:href="@{/main}">게시판 메인으로</a>
+&nbsp;|&nbsp;
+<a th:href="@{/}">홈으로</a>
+
+</body>
+</html>

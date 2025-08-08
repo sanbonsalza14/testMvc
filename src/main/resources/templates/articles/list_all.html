@@ -1,0 +1,18 @@
+﻿<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>전체 게시글</title>
+</head>
+<body>
+<h1>📋 전체 게시글 읽기 성공</h1>
+
+    <li><a th:href="@{/articles/1}">1번 게시글 보기</a></li>
+    <li><a th:href="@{/articles/2}">2번 게시글 보기</a></li>
+    <li><a th:href="@{/articles/3}">3번 게시글 보기</a></li>
+
+<p>여기는 전체 게시글 목록이 출력되는 화면입니다.</p>
+
+<p><a href="@{/}">[메인으로 돌아가기]</a></p>
+</body>
+</html>
